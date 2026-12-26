@@ -1,7 +1,9 @@
+import { Outlet } from 'react-router-dom'
+
 import Sidebar from './Sidebar'
 import Header from './Header'
 
-function MainLayout({ children }) {
+function MainLayout() {
   return (
     <div className="app">
       <Sidebar />
@@ -9,7 +11,7 @@ function MainLayout({ children }) {
       <main className="main-content">
         <Header />
 
-        {children}
+        <Outlet />
       </main>
     </div>
   )
