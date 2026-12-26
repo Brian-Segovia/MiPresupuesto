@@ -1,0 +1,95 @@
+
+/* ========================================
+   MiPresupuesto - Diseño responsive
+======================================== */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 210px;
+  }
+
+  .main-content {
+    padding: 25px;
+  }
+
+  .summary {
+    gap: 15px;
+  }
+
+  .summary-card {
+    padding: 20px;
+  }
+}
+
+/* Celulares */
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 18px;
+  }
+
+  .logo {
+    margin-bottom: 18px;
+  }
+
+  
+.sidebar nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.sidebar nav a {
+  padding: 10px 8px;
+  font-size: 13px;
+  text-align: center;
+  white-space: normal;
+  min-width: 0;
+}
+
+  .main-content {
+    padding: 20px 15px;
+  }
+
+  .header {
+    align-items: flex-start;
+    margin-bottom: 25px;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .user-profile p {
+    display: none;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .summary-card h2 {
+    font-size: 23px;
+  }
+
+  .movements {
+    padding: 18px;
+  }
+
+  .movement {
+    align-items: flex-start;
+  }
+
+  .movement strong {
+    font-size: 14px;
+  }
+}

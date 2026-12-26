@@ -1,0 +1,50 @@
+
+/* ========================================
+   MiPresupuesto - Estilos globales
+======================================== */
+
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #1e293b;
+  background-color: #f1f5f9;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-primary: #2563eb;
+  --color-primary-dark: #1e40af;
+  --color-background: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-text: #1e293b;
+  --color-text-muted: #64748b;
+  --color-border: #e2e8f0;
+  --color-income: #16a34a;
+  --color-expense: #dc2626;
+
+  --sidebar-width: 250px;
+  --border-radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
